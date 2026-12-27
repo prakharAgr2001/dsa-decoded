@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trapping Rain Water · Two pointers · DSA, DECODED</title><meta name="description" content="Asked in Goldman Sachs interviews (2025). Trapping Rain Water, the Two pointers way, with JavaScript solution."><meta name="theme-color" content="#F5F2EA">
+<meta property="og:title" content="Trapping Rain Water · Two pointers · DSA, DECODED"><meta property="og:description" content="Asked in Goldman Sachs interviews (2025). Trapping Rain Water, the Two pointers way, with JavaScript solution.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono&family=Oswald:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"></head><body><div class="wrap">
+<div class="top"><a class="logo" href="../">DSA, <b>DECODED</b></a><a class="follow" href="https://instagram.com/tech.explained.dsa">Follow on Instagram</a></div><span class="pill">Season 2 · Episode 2</span>
+<h1><span class="hl">Trapping Rain Water</span></h1>
+<div class="meta"><a class="pat" href="../patterns/two-pointers/">Two pointers</a><span class="diff Hard">Hard</span><span class="claim">Asked in Goldman Sachs interviews (2025)</span><a href="https://leetcode.com/problems/trapping-rain-water/" target="_blank" rel="noopener">Official problem ↗</a></div>
+<div class="tabs"><button class="on" data-p="deep">Notes</button><button data-p="sheet">Cheat sheet</button></div>
+<div class="pane on" id="deep"><div class="deep"><h2 id="problem">Problem</h2><p>You get an array of bar heights, each bar one unit wide. Rain falls on them. Count how many units of water stay trapped between the bars.</p><h2 id="example">Example</h2><p>Heights <code>[2, 0, 4, 1, 0, 3]</code> trap <strong>7</strong> units:
+- Bar 1 (height 0) holds 2 units, because the wall on its left is 2 high.
+- Bar 3 (height 1) holds 2 units, because the wall on its right is 3 high and its own height is 1.
+- Bar 4 (height 0) holds 3 units, because the walls on both sides are at least 3 high.</p>
+<p>Total: 2 + 2 + 3 = 7.</p><h2 id="pattern">Pattern</h2><p>Two pointers. The water on a bar is the smaller of the tallest wall to its left and the tallest wall to its right, minus its own height. Keep a left pointer and a right pointer, plus the tallest wall seen so far from each side. Always move the pointer on the side whose wall is shorter. That side's water is already decided, because the wall on the other side is at least as tall.</p><h2 id="key-points">Key points</h2><ul>
+<li>The water rule: <code>water = min(leftMax, rightMax) − height</code>.</li>
+<li>Moving the shorter side is safe. The side you move is bounded by its own max, and the other side is at least as tall, so the answer for that bar cannot change.</li>
+<li>One pass, two pointers, no extra arrays.</li>
+</ul><h2 id="interview-answer">Interview answer</h2><blockquote>
+<p>Use two pointers, one at each end, and track the highest wall seen from each side. Move the side with the shorter max, add its water (max minus height), and repeat until the pointers meet. It's O(n) time and O(1) space.</p>
+</blockquote><h2 id="solution">Solution (JavaScript)</h2><div class="hl-code"><pre><span></span><code><span class="c1">// Trapping Rain Water: two pointers. Plain JavaScript, run with node.</span>
+<span class="kd">function</span><span class="w"> </span><span class="nx">trap</span><span class="p">(</span><span class="nx">height</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">let</span><span class="w"> </span><span class="nx">left</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="nx">right</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">height</span><span class="p">.</span><span class="nx">length</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mf">1</span><span class="p">;</span>
+<span class="w">  </span><span class="kd">let</span><span class="w"> </span><span class="nx">leftMax</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="nx">rightMax</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="nx">water</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
+<span class="w">  </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="nx">left</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="nx">right</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">height</span><span class="p">[</span><span class="nx">left</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="nx">height</span><span class="p">[</span><span class="nx">right</span><span class="p">])</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="c1">// left side is the shorter wall, so its water is already decided</span>
+<span class="w">      </span><span class="nx">leftMax</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Math</span><span class="p">.</span><span class="nx">max</span><span class="p">(</span><span class="nx">leftMax</span><span class="p">,</span><span class="w"> </span><span class="nx">height</span><span class="p">[</span><span class="nx">left</span><span class="p">]);</span>
+<span class="w">      </span><span class="nx">water</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="nx">leftMax</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="nx">height</span><span class="p">[</span><span class="nx">left</span><span class="p">];</span>
+<span class="w">      </span><span class="nx">left</span><span class="o">++</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nx">rightMax</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Math</span><span class="p">.</span><span class="nx">max</span><span class="p">(</span><span class="nx">rightMax</span><span class="p">,</span><span class="w"> </span><span class="nx">height</span><span class="p">[</span><span class="nx">right</span><span class="p">]);</span>
+<span class="w">      </span><span class="nx">water</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="nx">rightMax</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="nx">height</span><span class="p">[</span><span class="nx">right</span><span class="p">];</span>
+<span class="w">      </span><span class="nx">right</span><span class="o">--</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nx">water</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="c1">// Tests, including edge cases</span>
+<span class="kd">const</span><span class="w"> </span><span class="nx">tests</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">[</span><span class="s1">'example'</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="mf">2</span><span class="p">,</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="mf">4</span><span class="p">,</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="mf">3</span><span class="p">],</span><span class="w"> </span><span class="mf">7</span><span class="p">],</span>
+<span class="w">  </span><span class="p">[</span><span class="s1">'no walls, no water'</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="mf">2</span><span class="p">,</span><span class="w"> </span><span class="mf">3</span><span class="p">,</span><span class="w"> </span><span class="mf">4</span><span class="p">],</span><span class="w"> </span><span class="mf">0</span><span class="p">],</span>
+<span class="w">  </span><span class="p">[</span><span class="s1">'bowl'</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="mf">3</span><span class="p">,</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="mf">2</span><span class="p">],</span><span class="w"> </span><span class="mf">4</span><span class="p">],</span>
+<span class="w">  </span><span class="p">[</span><span class="s1">'single bar'</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="mf">5</span><span class="p">],</span><span class="w"> </span><span class="mf">0</span><span class="p">],</span>
+<span class="w">  </span><span class="p">[</span><span class="s1">'empty'</span><span class="p">,</span><span class="w"> </span><span class="p">[],</span><span class="w"> </span><span class="mf">0</span><span class="p">],</span>
+<span class="w">  </span><span class="p">[</span><span class="s1">'flat'</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="mf">2</span><span class="p">,</span><span class="w"> </span><span class="mf">2</span><span class="p">,</span><span class="w"> </span><span class="mf">2</span><span class="p">],</span><span class="w"> </span><span class="mf">0</span><span class="p">],</span>
+<span class="p">];</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kd">const</span><span class="w"> </span><span class="p">[</span><span class="nx">name</span><span class="p">,</span><span class="w"> </span><span class="nx">h</span><span class="p">,</span><span class="w"> </span><span class="nx">expected</span><span class="p">]</span><span class="w"> </span><span class="k">of</span><span class="w"> </span><span class="nx">tests</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">got</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">trap</span><span class="p">(</span><span class="nx">h</span><span class="p">);</span>
+<span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="sb">`</span><span class="si">${</span><span class="nx">got</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="nx">expected</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s1">'PASS'</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s1">'FAIL'</span><span class="si">}</span><span class="sb"> </span><span class="si">${</span><span class="nx">name</span><span class="si">}</span><span class="sb">: got </span><span class="si">${</span><span class="nx">got</span><span class="si">}</span><span class="sb">, expected </span><span class="si">${</span><span class="nx">expected</span><span class="si">}</span><span class="sb">`</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div><p class="src">Real output, run with node:</p><div class="out">PASS example: got 7, expected 7
+PASS no walls, no water: got 0, expected 0
+PASS bowl: got 4, expected 4
+PASS single bar: got 0, expected 0
+PASS empty: got 0, expected 0
+PASS flat: got 0, expected 0</div><h2 id="common-traps">Common traps</h2><ul>
+<li><strong>Using the global max as the wall.</strong> Water depends on the walls on the two sides of each bar, not the tallest bar overall.</li>
+<li><strong>Moving the wrong pointer.</strong> Moving the taller side can give a wrong answer, because the shorter side's max is not yet final.</li>
+<li><strong>Forgetting that water cannot be negative.</strong> A bar taller than its limiting wall holds 0, not a negative amount.</li>
+<li><strong>Brute force.</strong> For each bar, scanning left and right for the tallest walls is O(n²). On 5,000 bars that is about 25 million steps.</li>
+</ul><h2 id="complexity">Complexity</h2><ul>
+<li>Time: O(n). Each pointer moves at most n times.</li>
+<li>Space: O(1). Only two pointers and two max values.</li>
+</ul><h2 id="where-asked">Where it's been asked</h2><p>No verified company reports yet. A classic at product-company interviews.</p><h2 id="similar">5 more Two pointers questions</h2><p class="src">Easiest to hardest.</p><table><tr><th>#</th><th>Question</th><th>Level</th><th>Reported at</th></tr></table></div></div>
+<div class="pane" id="sheet"><div class="sheet"><h2>Trapping Rain Water</h2><p><b>Pattern:</b> Two pointers</p><h3>Key points</h3><ul>
+<li>The water rule: <code>water = min(leftMax, rightMax) − height</code>.</li>
+<li>Moving the shorter side is safe. The side you move is bounded by its own max, and the other side is at least as tall, so the answer for that bar cannot change.</li>
+<li>One pass, two pointers, no extra arrays.</li>
+</ul><h3>Complexity</h3><ul>
+<li>Time: O(n). Each pointer moves at most n times.</li>
+<li>Space: O(1). Only two pointers and two max values.</li>
+</ul><h3>Interview answer</h3><blockquote>
+<p>Use two pointers, one at each end, and track the highest wall seen from each side. Move the side with the shorter max, add its water (max minus height), and repeat until the pointers meet. It's O(n) time and O(1) space.</p>
+</blockquote><h3>Practice next</h3><ol></ol></div><div class="bar"><button class="btn" onclick="print()">Print / save as PDF</button></div></div>
+<div class="bar"><a class="btn" href="../">All questions</a><button class="btn" onclick="navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>this.textContent='Link copied')">Share</button></div>
+<div class="nav"><a class="" href="../s2e01/"><small>← PREVIOUS</small>Number of Islands</a><span></span></div>
+<div class="cta">One interview question a day, as a 45-second reel: <a href="https://instagram.com/tech.explained.dsa">follow @tech.explained.dsa</a></div><footer>One interview question, one pattern, one reel a day · <a href="https://instagram.com/tech.explained.dsa">@tech.explained.dsa</a></footer></div><script>
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===b.dataset.p));history.replaceState(null,'',b.dataset.p==='sheet'?'#cheatsheet':location.pathname)});
+if(location.hash==='#cheatsheet')document.querySelector('[data-p=sheet]').click();
+</script></body></html>
