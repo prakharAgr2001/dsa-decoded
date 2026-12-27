@@ -200,6 +200,106 @@
   "posted_at": "2026-11-23 21:03 UTC"
  },
  {
+  "id": "S1E21",
+  "posted": true,
+  "video": "videos/S1E21.mp4",
+  "cover": "covers/S1E21.jpg",
+  "caption": "Google asked this 👀\nSubarray Sum Equals K, the Prefix sum + hash map way.\n💬 Comment NOTES for 5 more Prefix sum + hash map questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
+  "media_id": "18651926395047454",
+  "permalink": "https://www.instagram.com/reel/DgLnfOShMth/",
+  "posted_at": "2026-11-25 22:36 UTC"
+ },
+ {
+  "id": "S1E22",
+  "posted": true,
+  "video": "videos/S1E22.mp4",
+  "cover": "covers/S1E22.jpg",
+  "caption": "A classic interview question 👀\nBinary Search, the Binary search way.\n💬 Comment NOTES for 5 more Binary search questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
+  "media_id": "18043650053837770",
+  "permalink": "https://www.instagram.com/reel/DgOK0KuIqtI/",
+  "posted_at": "2026-11-26 22:23 UTC"
+ },
+ {
+  "id": "S1E23",
+  "posted": true,
+  "video": "videos/S1E23.mp4",
+  "cover": "covers/S1E23.jpg",
+  "caption": "A classic interview question 👀\nFind First and Last Position, the Binary search way.\n💬 Comment NOTES for 5 more Binary search questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
+  "media_id": "17985209844127763",
+  "permalink": "https://www.instagram.com/reel/DgQs6jLOKXr/",
+  "posted_at": "2026-11-27 22:00 UTC"
+ },
+ {
+  "id": "S1E24",
+  "posted": true,
+  "video": "videos/S1E24.mp4",
+  "cover": "covers/S1E24.jpg",
+  "caption": "A classic interview question 👀\nFind Peak Element, the Binary search way.\n💬 Comment NOTES for 5 more Binary search questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
+  "media_id": "18122223166777605",
+  "permalink": "https://www.instagram.com/reel/DgTKikEhSMK/",
+  "posted_at": "2026-11-28 20:57 UTC"
+ },
+ {
+  "id": "S1E25",
+  "posted": true,
+  "video": "videos/S1E25.mp4",
+  "cover": "covers/S1E25.jpg",
+  "caption": "Amazon asked this 👀\nSearch in Rotated Sorted Array, the Binary search way.\n💬 Comment NOTES for 5 more Binary search questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
+  "media_id": "18149375293574280",
+  "permalink": "https://www.instagram.com/reel/DgVx6n6hE44/",
+  "posted_at": "2026-11-29 21:20 UTC"
+ },
+ {
+  "id": "S1E26",
+  "posted": true,
+  "video": "videos/S1E26.mp4",
+  "cover": "covers/S1E26.jpg",
+  "caption": "Flipkart asked this 👀\nKoko Eating Bananas, the Binary search on answer way.\n💬 Comment NOTES for 5 more Binary search on answer questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
+  "media_id": "18119506916032038",
+  "permalink": "https://www.instagram.com/reel/DgZD8I5h_1l/",
+  "posted_at": "2026-12-01 03:55 UTC"
+ },
+ {
+  "id": "S1E27",
+  "posted": true,
+  "video": "videos/S1E27.mp4",
+  "cover": "covers/S1E27.jpg",
+  "caption": "ServiceNow asked this 👀\nValid Parentheses, the Stack way.\n💬 Comment NOTES for 5 more Stack questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
+  "media_id": "18080258018780583",
+  "permalink": "https://www.instagram.com/reel/DgcfMvWSjfV/",
+  "posted_at": "2026-12-02 11:51 UTC"
+ },
+ {
+  "id": "S1E28",
+  "posted": true,
+  "video": "videos/S1E28.mp4",
+  "cover": "covers/S1E28.jpg",
+  "caption": "A classic interview question 👀\nMin Stack, the Stack way.\n💬 Comment NOTES for 5 more Stack questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
+  "media_id": "18420752902082289",
+  "permalink": "https://www.instagram.com/reel/Dgff3bRJtz_/",
+  "posted_at": "2026-12-03 15:54 UTC"
+ },
+ {
+  "id": "S1E29",
+  "posted": true,
+  "video": "videos/S1E29.mp4",
+  "cover": "covers/S1E29.jpg",
+  "caption": "Goldman Sachs asked this 👀\nNext Greater Element, the Monotonic stack way.\n💬 Comment NOTES for 5 more Monotonic stack questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
+  "media_id": "17915645532584410",
+  "permalink": "https://www.instagram.com/reel/DgirHTMBD2m/",
+  "posted_at": "2026-12-04 21:30 UTC"
+ },
+ {
+  "id": "S1E30",
+  "posted": true,
+  "video": "videos/S1E30.mp4",
+  "cover": "covers/S1E30.jpg",
+  "caption": "A classic interview question 👀\nDaily Temperatures, the Monotonic stack way.\n💬 Comment NOTES for 5 more Monotonic stack questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
+  "media_id": "18021838796963826",
+  "permalink": "https://www.instagram.com/reel/DglOkYZBiff/",
+  "posted_at": "2026-12-05 21:19 UTC"
+ },
+ {
   "id": "X1",
   "posted": true,
   "video": "videos/X1.mp4",
@@ -601,103 +701,10 @@
   "posted_at": "2026-11-24 11:49 UTC"
  },
  {
-  "id": "S1E21",
-  "posted": true,
-  "video": "videos/S1E21.mp4",
-  "cover": "covers/S1E21.jpg",
-  "caption": "Google asked this 👀\nSubarray Sum Equals K, the Prefix sum + hash map way.\n💬 Comment NOTES for 5 more Prefix sum + hash map questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
-  "media_id": "18651926395047454",
-  "permalink": "https://www.instagram.com/reel/DgLnfOShMth/",
-  "posted_at": "2026-11-25 22:36 UTC"
- },
- {
-  "id": "S1E22",
-  "posted": true,
-  "video": "videos/S1E22.mp4",
-  "cover": "covers/S1E22.jpg",
-  "caption": "A classic interview question 👀\nBinary Search, the Binary search way.\n💬 Comment NOTES for 5 more Binary search questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
-  "media_id": "18043650053837770",
-  "permalink": "https://www.instagram.com/reel/DgOK0KuIqtI/",
-  "posted_at": "2026-11-26 22:23 UTC"
- },
- {
-  "id": "S1E23",
-  "posted": true,
-  "video": "videos/S1E23.mp4",
-  "cover": "covers/S1E23.jpg",
-  "caption": "A classic interview question 👀\nFind First and Last Position, the Binary search way.\n💬 Comment NOTES for 5 more Binary search questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
-  "media_id": "17985209844127763",
-  "permalink": "https://www.instagram.com/reel/DgQs6jLOKXr/",
-  "posted_at": "2026-11-27 22:00 UTC"
- },
- {
-  "id": "S1E24",
-  "posted": true,
-  "video": "videos/S1E24.mp4",
-  "cover": "covers/S1E24.jpg",
-  "caption": "A classic interview question 👀\nFind Peak Element, the Binary search way.\n💬 Comment NOTES for 5 more Binary search questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
-  "media_id": "18122223166777605",
-  "permalink": "https://www.instagram.com/reel/DgTKikEhSMK/",
-  "posted_at": "2026-11-28 20:57 UTC"
- },
- {
-  "id": "S1E25",
-  "posted": true,
-  "video": "videos/S1E25.mp4",
-  "cover": "covers/S1E25.jpg",
-  "caption": "Amazon asked this 👀\nSearch in Rotated Sorted Array, the Binary search way.\n💬 Comment NOTES for 5 more Binary search questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
-  "media_id": "18149375293574280",
-  "permalink": "https://www.instagram.com/reel/DgVx6n6hE44/",
-  "posted_at": "2026-11-29 21:20 UTC"
- },
- {
-  "id": "S1E26",
-  "posted": true,
-  "video": "videos/S1E26.mp4",
-  "cover": "covers/S1E26.jpg",
-  "caption": "Flipkart asked this 👀\nKoko Eating Bananas, the Binary search on answer way.\n💬 Comment NOTES for 5 more Binary search on answer questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
-  "media_id": "18119506916032038",
-  "permalink": "https://www.instagram.com/reel/DgZD8I5h_1l/",
-  "posted_at": "2026-12-01 03:55 UTC"
- },
- {
-  "id": "S1E27",
-  "posted": true,
-  "video": "videos/S1E27.mp4",
-  "cover": "covers/S1E27.jpg",
-  "caption": "ServiceNow asked this 👀\nValid Parentheses, the Stack way.\n💬 Comment NOTES for 5 more Stack questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
-  "media_id": "18080258018780583",
-  "permalink": "https://www.instagram.com/reel/DgcfMvWSjfV/",
-  "posted_at": "2026-12-02 11:51 UTC"
- },
- {
-  "id": "S1E28",
-  "posted": true,
-  "video": "videos/S1E28.mp4",
-  "cover": "covers/S1E28.jpg",
-  "caption": "A classic interview question 👀\nMin Stack, the Stack way.\n💬 Comment NOTES for 5 more Stack questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
-  "media_id": "18420752902082289",
-  "permalink": "https://www.instagram.com/reel/Dgff3bRJtz_/",
-  "posted_at": "2026-12-03 15:54 UTC"
- },
- {
-  "id": "S1E29",
-  "posted": true,
-  "video": "videos/S1E29.mp4",
-  "cover": "covers/S1E29.jpg",
-  "caption": "Goldman Sachs asked this 👀\nNext Greater Element, the Monotonic stack way.\n💬 Comment NOTES for 5 more Monotonic stack questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
-  "media_id": "17915645532584410",
-  "permalink": "https://www.instagram.com/reel/DgirHTMBD2m/",
-  "posted_at": "2026-12-04 21:30 UTC"
- },
- {
-  "id": "S1E30",
-  "posted": true,
-  "video": "videos/S1E30.mp4",
-  "cover": "covers/S1E30.jpg",
-  "caption": "A classic interview question 👀\nDaily Temperatures, the Monotonic stack way.\n💬 Comment NOTES for 5 more Monotonic stack questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
-  "media_id": "18021838796963826",
-  "permalink": "https://www.instagram.com/reel/DglOkYZBiff/",
-  "posted_at": "2026-12-05 21:19 UTC"
+  "id": "S2E01",
+  "posted": false,
+  "video": "videos/S2E01.mp4",
+  "cover": "covers/S2E01.jpg",
+  "caption": "Amazon asked this 👀\nNumber of Islands, the Flood fill way.\n💬 Comment NOTES for 5 more Flood fill questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained"
  }
 ]
