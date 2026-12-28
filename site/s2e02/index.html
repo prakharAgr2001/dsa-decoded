@@ -50,12 +50,7 @@
 <span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">got</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">trap</span><span class="p">(</span><span class="nx">h</span><span class="p">);</span>
 <span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="sb">`</span><span class="si">${</span><span class="nx">got</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="nx">expected</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s1">'PASS'</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s1">'FAIL'</span><span class="si">}</span><span class="sb"> </span><span class="si">${</span><span class="nx">name</span><span class="si">}</span><span class="sb">: got </span><span class="si">${</span><span class="nx">got</span><span class="si">}</span><span class="sb">, expected </span><span class="si">${</span><span class="nx">expected</span><span class="si">}</span><span class="sb">`</span><span class="p">);</span>
 <span class="p">}</span>
-</code></pre></div><p class="src">Real output, run with node:</p><div class="out">PASS example: got 7, expected 7
-PASS no walls, no water: got 0, expected 0
-PASS bowl: got 4, expected 4
-PASS single bar: got 0, expected 0
-PASS empty: got 0, expected 0
-PASS flat: got 0, expected 0</div><h2 id="common-traps">Common traps</h2><ul>
+</code></pre></div><p class="src">Real output, run with node:</p><div class="out"></div><h2 id="common-traps">Common traps</h2><ul>
 <li><strong>Using the global max as the wall.</strong> Water depends on the walls on the two sides of each bar, not the tallest bar overall.</li>
 <li><strong>Moving the wrong pointer.</strong> Moving the taller side can give a wrong answer, because the shorter side's max is not yet final.</li>
 <li><strong>Forgetting that water cannot be negative.</strong> A bar taller than its limiting wall holds 0, not a negative amount.</li>
