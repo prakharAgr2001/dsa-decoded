@@ -5,6 +5,7 @@
   E01 = W3 look, E16 = T1; the rest are NB specs (engine/nbspec.py -> webreels/_kit/nb.js).
   Per-episode flow: spec.py -> Speko TTS (Fenrir 1.2) -> transcribe (word_timestamps) for scene starts -> python3 -m engine.ep prep ID raw.wav anchors -> python3 -m engine.cuecheck ID -> queue.
 - 2026-12-29: 14 company interview reels (X11-X15, X17-X23, X25, X28) queued ahead of S2E02, built with engine/iex.py. Focus: company, rounds, style, questions; no verdicts or candidate story.
+  X24 (Groww) and X27 (Meesho): unverified sources, covers say INTERVIEW PREP, EP late=True puts them after waiting episodes.
   Captions live in EP['caption']. build_queue.py keeps the existing order of X reels in the queue.
 - Next: notes pages (notes/eps/s1eNN.md + .js, EP asked/similar lists) and site; push once the GitHub repo is reachable; IG secrets for @tech.explained.dsa.
 

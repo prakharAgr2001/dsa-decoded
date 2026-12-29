@@ -1,0 +1,12 @@
+from engine.iex import series
+# Source: frontend101.com article, Groww Backend Software Engineer, Dec 12 2026. Pasted by the page owner on 2026-12-29. No verdicts or candidate story on purpose.
+EP, NARRATION, NB = series("X24", "Groww","Backend Engineer","all 4 rounds","Backend Engineer · Java, Go",
+"Here's what Groww asks in a backend engineer interview. All four rounds.",[
+("Round one, DSA. A variation of LRU and LFU cache. And a bounded blocking queue.","Round 1 · DSA",["✓ [LRU / LFU cache]|lru|K","     variation|lfu|k","✓ bounded|bounded|K","     blocking queue|blocking|K"]),
+("Round two, machine coding. Build a logger rate limiter. Midway, they add more. Handle concurrent requests, and write unit tests.","Round 2 · Machine coding",["Build a|build|k","[logger rate limiter]|logger|K","","Then they add:|add|R","✓ concurrent requests","✓ unit tests"]),
+("Round three, system design. Design a high throughput ingestion and storage pipeline. Partitioning, replication and backpressure.","Round 3 · HLD",["[ingestion + storage]|ingestion|K","[pipeline]|pipeline|K","✓ partitioning","✓ replication","✓ backpressure"]),
+("The follow-ups? How do you pick a sharding key? How do you guarantee idempotency? And what if a downstream service goes down?","Round 3 · Follow-ups",["✓ pick a sharding key|sharding","✓ handle traffic spikes|key","✓ [idempotency]||B","","“a dependency is down?”|downstream|R"]),
+("Round four, the hiring manager. Your most complex system, and the hardest trade-off. A production outage, and its root cause. And a time you disagreed with a teammate.","Round 4 · Hiring manager",["✓ most complex system|complex","✓ hardest trade-off|hardest","","✓ [production outage]|production|R","     root cause?|root|k","✓ a disagreement|disagreed"])],
+["R1  LRU / LFU cache,","     bounded blocking queue","R2  logger rate limiter","     concurrency, unit tests","R3  ingestion pipeline","     sharding, idempotency","R4  outage, trade-offs"])
+EP['late'] = True   # unverified source: labelled INTERVIEW PREP, posts after the waiting episodes
+EP['caption'] = 'Groww interview prep: Backend Engineer, round by round 👇\nLRU/LFU cache, a logger rate limiter with concurrency, and an ingestion pipeline.\nBased on an online interview write-up, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewprep #dsa #codinginterview #softwareengineer #groww #backend #systemdesign'

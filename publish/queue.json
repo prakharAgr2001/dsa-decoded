@@ -814,5 +814,19 @@
   "video": "videos/S2E02.mp4",
   "cover": "covers/S2E02.jpg",
   "caption": "Goldman Sachs asked this 👀\nTrapping Rain Water, the Two pointers way.\n💬 Comment NOTES for 5 more Two pointers questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained"
+ },
+ {
+  "id": "X24",
+  "posted": false,
+  "video": "videos/X24.mp4",
+  "cover": "covers/X24.jpg",
+  "caption": "Groww interview prep: Backend Engineer, round by round 👇\nLRU/LFU cache, a logger rate limiter with concurrency, and an ingestion pipeline.\nBased on an online interview write-up, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewprep #dsa #codinginterview #softwareengineer #groww #backend #systemdesign"
+ },
+ {
+  "id": "X27",
+  "posted": false,
+  "video": "videos/X27.mp4",
+  "cover": "covers/X27.jpg",
+  "caption": "Meesho interview prep: Frontend Developer, round by round 👇\nEvent loop, debounce and throttle, a React progress bar, and array intersection.\nBased on an online interview write-up, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewprep #dsa #codinginterview #softwareengineer #meesho #frontend #reactjs"
  }
 ]

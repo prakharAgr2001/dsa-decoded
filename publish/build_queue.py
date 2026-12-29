@@ -33,7 +33,8 @@ if __name__ == '__main__':
     # interview-experience reels (X*) go right after whatever is already posted, ahead of unposted episodes
     ais = sorted((os.path.basename(p)[:-4] for p in glob.glob('videos/Y*.mp4')), key=lambda x: int(x[1:]))
     posted = [i for i in ids if old.get(i, {}).get('posted')]
-    for eid in posted + ies + ais + [i for i in ids if i not in posted]:
+    late = [x for x in ies if load(x).get('late')]   # EP['late']: after the waiting episodes
+    for eid in posted + [x for x in ies if x not in late] + ais + [i for i in ids if i not in posted] + late:
         ep = load(eid); e = old.get(eid, {'id': eid, 'posted': False})
         e.update(video=f'videos/{eid}.mp4', cover=f'covers/{eid}.jpg', caption=ai_caption(ep) if eid.startswith('Y') else ie_caption(ep) if eid.startswith('X') else caption(ep))
         if ep.get('hold'): e['hold'] = True

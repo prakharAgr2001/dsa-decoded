@@ -1,0 +1,13 @@
+from engine.iex import series
+# Source: Pasted article, Meesho frontend SDE, Jan 8 2026. Pasted by the page owner on 2026-12-29. No verdicts or candidate story on purpose.
+EP, NARRATION, NB = series("X27", "Meesho","Frontend Developer","all 4 rounds","Frontend Developer",
+"Here's what Meesho asks in a frontend developer interview. All four rounds.",[
+("Round one, JavaScript and React. The event loop, async behaviour and execution contexts. Then useEffect, useMemo and custom hooks.","Round 1 · JS + React",["✓ [event loop]|event|B","✓ async behaviour|async","✓ execution context|execution","","✓ useEffect, useMemo|useeffect","✓ custom hooks"]),
+("How does the virtual DOM work? Then write debounce and throttle from scratch, with edge cases.","Round 1 · Hands-on",["✓ virtual DOM|virtual","","Write from scratch:|write|R","[debounce]|debounce|K","[throttle]|throttle|K","✓ edge cases|edge"]),
+("Round two, machine coding. Build a reusable progress bar in React. Dynamic percentage, custom colours and labels, smooth transitions. And make it accessible.","Round 2 · Machine coding",["Build a [progress bar]|progress|K","▓▓▓▓▓▓▓░░░  65%|bar|g","✓ dynamic percentage|dynamic","✓ custom colours, labels|custom","✓ smooth transitions","✓ accessible"]),
+("The follow-ups? Props design. Fewer re-renders. And CSS modules versus Tailwind.","Round 2 · Follow-ups",["✓ props design","✓ fewer re-renders|fewer","✓ CSS modules|css","     vs Tailwind|tailwind"]),
+("Round three, DSA. Find the intersection of two arrays. Handle duplicates and large inputs. Then, what about union and difference?","Round 3 · DSA",["[array intersection]|intersection|K","1 2 2 3  ∩  2 2 4|arrays|k","→ 2 2|arrays|G","✓ duplicates","✓ large inputs|large","then union, difference|union|R"]),
+("Round four, HR and culture fit. Projects you led, debugging under pressure, and speed versus quality.","Round 4 · HR + culture",["✓ projects you led|projects","✓ debugging","     under pressure|pressure|k","✓ [speed vs quality]|speed|R"])],
+["R1  event loop, hooks","     debounce, throttle","R2  React progress bar","     props, re-renders","R3  array intersection","R4  ownership,","     speed vs quality"])
+EP['late'] = True   # unverified source: labelled INTERVIEW PREP, posts after the waiting episodes
+EP['caption'] = 'Meesho interview prep: Frontend Developer, round by round 👇\nEvent loop, debounce and throttle, a React progress bar, and array intersection.\nBased on an online interview write-up, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewprep #dsa #codinginterview #softwareengineer #meesho #frontend #reactjs'
