@@ -14,6 +14,7 @@ def ai_caption(ep):
             f"Save this for later and follow @{IG_HANDLE} for more AI tools\n\n{AI_TAGS}")
 
 def ie_caption(ep):
+    if ep.get('caption'): return ep['caption']
     return (f"{ep['title']}: every round, from a real LeetCode Discuss post.\n"
             f"Follow @{IG_HANDLE} for more real interview breakdowns\n\n{HASHTAGS}")
 
@@ -25,9 +26,10 @@ def caption(ep):
 
 if __name__ == '__main__':
     old = {e['id']: e for e in json.load(open('publish/queue.json'))} if os.path.exists('publish/queue.json') else {}
+    pos = {i: n for n, i in enumerate(old)}
     out = []
     ids = sorted((os.path.basename(p)[:-4] for p in glob.glob('videos/S*E*.mp4')), key=key)
-    ies = sorted((os.path.basename(p)[:-4] for p in glob.glob('videos/X*.mp4')), key=lambda x: int(x[1:]))
+    ies = sorted((os.path.basename(p)[:-4] for p in glob.glob('videos/X*.mp4')), key=lambda x: (pos.get(x, len(pos)), int(x[1:])))   # keep their order in the queue; new ones go last
     # interview-experience reels (X*) go right after whatever is already posted, ahead of unposted episodes
     ais = sorted((os.path.basename(p)[:-4] for p in glob.glob('videos/Y*.mp4')), key=lambda x: int(x[1:]))
     posted = [i for i in ids if old.get(i, {}).get('posted')]

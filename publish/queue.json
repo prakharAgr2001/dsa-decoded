@@ -300,6 +300,16 @@
   "posted_at": "2026-12-05 21:19 UTC"
  },
  {
+  "id": "S2E01",
+  "posted": true,
+  "video": "videos/S2E01.mp4",
+  "cover": "covers/S2E01.jpg",
+  "caption": "Amazon asked this 👀\nNumber of Islands, the Flood fill way.\n💬 Comment NOTES for 5 more Flood fill questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
+  "media_id": "18120719798611155",
+  "permalink": "https://www.instagram.com/reel/DhgrNl1B59c/",
+  "posted_at": "2026-12-28 23:24 UTC"
+ },
+ {
   "id": "X1",
   "posted": true,
   "video": "videos/X1.mp4",
@@ -399,6 +409,104 @@
   "media_id": "18117767972158242",
   "permalink": "https://www.instagram.com/reel/DgHyk2xFHVs/",
   "posted_at": "2026-11-24 10:56 UTC"
+ },
+ {
+  "id": "X19",
+  "posted": false,
+  "video": "videos/X19.mp4",
+  "cover": "covers/X19.jpg",
+  "caption": "What CRED asks in an SDE 2 interview, round by round 👇\nA 24-hour take-home where AI is allowed, then LSM trees, SSTables and attention.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #cred #sde2 #systemdesign"
+ },
+ {
+  "id": "X20",
+  "posted": false,
+  "video": "videos/X20.mp4",
+  "cover": "covers/X20.jpg",
+  "caption": "What PhonePe asks in an SDE 2 Backend interview, round by round 👇\nFour rounds, including \"design something like Shazam\".\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #phonepe #sde2 #systemdesign"
+ },
+ {
+  "id": "X22",
+  "posted": false,
+  "video": "videos/X22.mp4",
+  "cover": "covers/X22.jpg",
+  "caption": "What Swiggy asks in an SDE 1 Frontend interview, round by round 👇\nFile explorer in React, a circle that follows the cursor, and promises in a for loop.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #swiggy #frontend #reactjs"
+ },
+ {
+  "id": "X13",
+  "posted": false,
+  "video": "videos/X13.mp4",
+  "cover": "covers/X13.jpg",
+  "caption": "What Atlassian asks in an SDE 2 Backend interview, round by round 👇\nSix rounds, and in one you prompt an AI agent instead of writing the code yourself.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #atlassian #sde2 #systemdesign"
+ },
+ {
+  "id": "X21",
+  "posted": false,
+  "video": "videos/X21.mp4",
+  "cover": "covers/X21.jpg",
+  "caption": "What Postman asks in a Senior Frontend Engineer interview, round by round 👇\nA Promise from scratch, a React timer, web security and a Slack-style chat app.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nSource: Saumyadip Mandal on Medium.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #postman #frontend #javascript"
+ },
+ {
+  "id": "X14",
+  "posted": false,
+  "video": "videos/X14.mp4",
+  "cover": "covers/X14.jpg",
+  "caption": "What Kotak asks in an SDE 2 Backend interview, round by round 👇\nDSA + LLD + HLD in a single 90-minute round.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #kotak #sde2 #lowleveldesign"
+ },
+ {
+  "id": "X28",
+  "posted": false,
+  "video": "videos/X28.mp4",
+  "cover": "covers/X28.jpg",
+  "caption": "What Nykaa asks in an SDE 1 interview, round by round 👇\nCourse Schedule, Splitwise, and N users buying the same item at once.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #nykaa #sde1 #lowleveldesign"
+ },
+ {
+  "id": "X23",
+  "posted": false,
+  "video": "videos/X23.mp4",
+  "cover": "covers/X23.jpg",
+  "caption": "What Zomato District asks in an SDE 1 interview, round by round 👇\nRestaurant timings in one data structure, SQL joins and a deadlock.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #zomato #sde1 #systemdesign"
+ },
+ {
+  "id": "X18",
+  "posted": false,
+  "video": "videos/X18.mp4",
+  "cover": "covers/X18.jpg",
+  "caption": "What Flipkart asks in an SDE 2 interview, round by round 👇\nDistributed task scheduler, code review, and an airline ticket system.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #flipkart #sde2 #machinecoding"
+ },
+ {
+  "id": "X25",
+  "posted": false,
+  "video": "videos/X25.mp4",
+  "cover": "covers/X25.jpg",
+  "caption": "What Angel One asks in an SDE 2 Frontend interview, round by round 👇\nOutput questions, a reduce polyfill, an abortable API call and a login form.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #angelone #frontend #javascript"
+ },
+ {
+  "id": "X11",
+  "posted": false,
+  "video": "videos/X11.mp4",
+  "cover": "covers/X11.jpg",
+  "caption": "What Paytm asks in a Senior Software Engineer interview, round by round 👇\nLinked list, longest common substring, Spring Boot, and a Shiprocket-style design.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #paytm #java #systemdesign"
+ },
+ {
+  "id": "X17",
+  "posted": false,
+  "video": "videos/X17.mp4",
+  "cover": "covers/X17.jpg",
+  "caption": "What Nugget by Zomato asks in an SDE 1 interview, round by round 👇\nFriend circles, a P2P chess game and an ad pacing service.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #zomato #sde1 #systemdesign"
+ },
+ {
+  "id": "X15",
+  "posted": false,
+  "video": "videos/X15.mp4",
+  "cover": "covers/X15.jpg",
+  "caption": "What Avathon asks in an SDE 2 interview, round by round 👇\nOne \"HLD\" round that covers .NET, Kafka, Redis, JWT and React.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #avathon #sde2 #dotnet"
+ },
+ {
+  "id": "X12",
+  "posted": false,
+  "video": "videos/X12.mp4",
+  "cover": "covers/X12.jpg",
+  "caption": "What Wells Fargo asks in a Java Software Engineer interview, round by round 👇\nStreams, circuit breakers, and a surprise: embeddings and vector databases.\nBased on one candidate's experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #wellsfargo #java #springboot"
  },
  {
   "id": "Y1",
@@ -699,16 +807,6 @@
   "media_id": "17972554565964301",
   "permalink": "https://www.instagram.com/reel/DgH4qbyDZ2R/",
   "posted_at": "2026-11-24 11:49 UTC"
- },
- {
-  "id": "S2E01",
-  "posted": true,
-  "video": "videos/S2E01.mp4",
-  "cover": "covers/S2E01.jpg",
-  "caption": "Amazon asked this 👀\nNumber of Islands, the Flood fill way.\n💬 Comment NOTES for 5 more Flood fill questions\n📤 Send this to a friend with an interview this week\nFollow @tech.explained.dsa\n\n#dsa #leetcode #codinginterview #javascript #placements #techexplained",
-  "media_id": "18120719798611155",
-  "permalink": "https://www.instagram.com/reel/DhgrNl1B59c/",
-  "posted_at": "2026-12-28 23:24 UTC"
  },
  {
   "id": "S2E02",

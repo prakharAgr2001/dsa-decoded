@@ -1,0 +1,11 @@
+from engine.iex import series
+# Source: LeetCode Discuss (anonymous), PhonePe SDE-2 Backend, posted Sep 29 2026. Pasted by the page owner on 2026-12-29. No verdicts or candidate story on purpose.
+EP, NARRATION, NB = series("X20", "PhonePe","SDE 2 · Backend","4 rounds","SDE 2 · Backend",
+"Here's what PhonePe asks in an SDE 2 backend interview. All four rounds.",[
+("Round one, machine coding. Build a to-do list app, with a proper low level design. And no AI tools allowed.","Round 1 · Machine coding",["Build a|build|k","[to-do list app]|todo|K","✓ proper LLD|proper","✓ working code|design","","no AI tools|ai|R"]),
+("Then a code review, up to sixty minutes. Why this approach? What are the edge cases? And can you optimise this function?","Round 1 · Code review",["“why this approach?”|why","“edge cases?”|edge","“trade-offs?”|cases","","[“optimise this function”]|optimise|R"]),
+("Round two, DSA. Two medium problems. One on graphs, one on sets. Both are hidden inside a story. So first, work out what's being asked.","Round 2 · DSA",["2 medium problems|two|K","✓ graphs","✓ sets","","[hidden inside a story]|hidden|R"]),
+("Round three, high level design. Design something like Shazam. Take a short audio clip, and find the song. How do you process audio, store it, match it, and scale it?","Round 3 · HLD",["Design something like|something|k","[Shazam]|shazam|K","audio clip → song|audio|G","✓ process + store audio|process","✓ match the clip|match","✓ scale it|scale"]),
+("Round four, the hiring manager. About seventy-five minutes. A project deep dive, on-call scenarios, production systems, and your CI/CD pipeline.","Round 4 · Hiring manager",["✓ project deep dive","✓ on-call scenarios|oncall","✓ production systems","✓ CI/CD pipeline|cicd"])],
+["R1  to-do list app (LLD)","     code review, optimise","R2  graph + set problems","R3  design Shazam","     audio match, storage, scale","R4  project deep dive,","     on-call, CI/CD"])
+EP['caption'] = 'What PhonePe asks in an SDE 2 Backend interview, round by round 👇\nFour rounds, including "design something like Shazam".\nBased on one candidate\'s experience, so your rounds may differ. Save it for your prep.\nWhich company next? Follow @tech.explained.dsa\n\n#interviewexperience #dsa #codinginterview #softwareengineer #phonepe #sde2 #systemdesign'
