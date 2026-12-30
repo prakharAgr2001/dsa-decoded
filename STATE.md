@@ -11,7 +11,7 @@
 
 ## Open decisions
 - Instagram handle: @tech.explained.dsa (decided; separate page).
-- Posting slot: provisional 18:47 IST + backup 19:27 IST (cron 17 13 / 57 13 UTC).
+- Posting slot: 14:00 IST daily (decided 2026-12-30; early crons + wait, see post-reel.yml).
 - Netlify project name / URL (config.py SITE_URL).
 
 ## Seasons

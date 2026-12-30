@@ -9,7 +9,7 @@ VER = os.environ.get('GRAPH_VERSION', 'v24.0')
 QUEUE = os.environ.get('QUEUE') or 'publish/queue.json'
 TRIAL = os.environ.get('TRIAL') == '1'  # Instagram trial reel: shown to non-followers first
 # pin media URLs to the exact commit: never stale-cached, and a URL Instagram saw as 404 earlier is a fresh URL now
-RAW = 'https://raw.githubusercontent.com/' + os.environ.get('GITHUB_REPOSITORY', 'prakharAgr2001/dsa-decoded') + '/' + (os.environ.get('GITHUB_SHA') or 'main') + '/'
+RAW = 'https://raw.githubusercontent.com/' + os.environ.get('GITHUB_REPOSITORY', 'prakharAgr2001/dsa-decoded') + '/' + (os.environ.get('MEDIA_SHA') or os.environ.get('GITHUB_SHA') or 'main') + '/'
 
 def pick_host():
     # Instagram-login tokens live on graph.instagram.com, Facebook/system-user tokens on graph.facebook.com
@@ -39,6 +39,19 @@ def make_container(host, e, trial):
         time.sleep(10)
     print('processing timed out'); return None
 
+def wait_until(hhmm):
+    # daily run: the video is already processed by Instagram, hold the final publish until this IST time (max 20 min)
+    if not hhmm: return
+    t = time.gmtime(time.time() + 5.5 * 3600); h, m = map(int, hhmm.split(':'))
+    left = (h * 60 + m) * 60 - (t.tm_hour * 3600 + t.tm_min * 60 + t.tm_sec)
+    if 0 < left <= 1200: print('ready, publishing in', left, 's'); time.sleep(left)
+
+def posted_today(q, now=None):
+    # daily run: one reel per IST calendar day
+    day = lambda ts: time.strftime('%Y-%m-%d', time.gmtime(ts + 5.5 * 3600))
+    today = day(time.time() if now is None else now)
+    return any(day(calendar.timegm(time.strptime(e['posted_at'], '%Y-%m-%d %H:%M UTC'))) == today for e in q if e.get('posted_at'))
+
 def post(host, e):
     # Instagram sometimes fails processing for no reason on our side (e.g. "error code 2207076").
     # Its docs say: make a NEW container and try again. Last attempt drops the trial flag.
@@ -48,6 +61,7 @@ def post(host, e):
         if cid: break
         if attempt < 3: print(f'attempt {attempt} failed, retrying in 60 s with a new container'); time.sleep(60)
     if not cid: sys.exit(f'{e["id"]}: Instagram could not process the video after 3 attempts')
+    wait_until(os.environ.get('NOT_BEFORE_IST'))
     p = requests.post(f'{host}/{VER}/{IG_ID}/media_publish', data={'creation_id': cid, 'access_token': TOKEN}, timeout=60)
     if not p.ok: sys.exit(f'publish failed: {p.text}')
     mid = p.json()['id']
@@ -65,6 +79,8 @@ if __name__ == '__main__':
                     for e in q if e.get('posted_at')), default=0)
         if time.time() - last < gap * 3600:
             print(f'Already posted within {gap} h, skipping this run.'); sys.exit(0)
+    if os.environ.get('SKIP_IF_POSTED_TODAY') == '1' and not want and posted_today(q):
+        print('Already posted today (IST), skipping this run.'); sys.exit(0)
     cands = [e for e in q if (e['id'] == want if want else not e['posted'] and not e.get('hold'))]  # hold: keep in queue, don't auto-post
     n, done = int(os.environ.get('COUNT') or 1), 0
     for e in cands:

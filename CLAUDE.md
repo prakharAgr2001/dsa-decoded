@@ -46,7 +46,7 @@ No code in the reel. Every number on screen is computed (in JS or a checked comm
 ## Posting (GitHub Actions, .github/workflows/post-reel.yml)
 - Media URLs pinned to GITHUB_SHA; missing video/cover -> skipped, not failed; `hold: true` keeps an item from auto-posting.
 - Instagram processing errors retried 3x with a fresh container. Normal reels, share_to_feed true (trial only on request).
-- Cron on off-peak minutes + backup 40 min later + SKIP_IF_POSTED_WITHIN_H. Never 11:31 or 13:17 IST if the same account as frontend-decoded.
+- Goes live at 14:00 IST. GitHub starts crons 5-10 h late, so several early starts are booked; one landing 08:25-13:48 IST waits and publishes at 14:00, the rest skip (SKIP_IF_POSTED_TODAY, one reel per IST day).
 - Manual run: `gh api repos/prakharAgr2001/dsa-decoded/actions/workflows/post-reel.yml/dispatches -f ref=main -f 'inputs[episode]=S1E01'` (not `gh workflow run`).
 - IG_TOKEN / IG_USER_ID secrets are set by the owner. Never ask for tokens, never set secrets.
 
